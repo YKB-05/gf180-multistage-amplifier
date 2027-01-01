@@ -1,0 +1,8 @@
+GF180MCU 3.3 V MOS educational package, FS/SF matched edition.
+Upstream copyright 2022 GlobalFoundries PDK Authors, Apache License 2.0.
+Original LTspice educational package published by Hooman Reyhani, with tutorial by Lokesh Rajendran and Hooman Reyhani.
+Original package https://courses.hoomanreyhani.com/wp-content/uploads/2024/01/gf180_spice_models_20240101.zip
+Official source https://github.com/google/globalfoundries-pdk-libs-gf180mcu_fd_pr/tree/9f992d5a9186d1f7820c58f039c484ad35b2edea
+Modification prepared for course use: four dedicated FS/SF direct-M MOS libraries added; cmos_fs.txt and cmos_sf.txt now select them.
+The original TT/FF/SS, passive-device, and existing subcircuit files are retained byte-for-byte.
+Validation concerns deterministic 3.3 V MOS DC/AC/transient behavior in ngspice. See VALIDATION.md for scope and limitations.

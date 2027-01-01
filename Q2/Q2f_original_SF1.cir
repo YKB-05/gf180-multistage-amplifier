@@ -1,0 +1,22 @@
+* Original CS, follower comparisons
+.include "../GF180_LTspice/all_tttt.txt"
+.temp 27
+VDD dd 0 3.3
+Vsig sig 0 AC 1
+Rsig sig x 10k
+Cin x g 1u
+Rgu dd g 200k
+Rgl g 0 200k
+M1 d g s 0 nmos_3p3 W=50u L=0.28u
+Rd dd d 7.5k
+Rs s 0 3k
+Cs s 0 10u
+M2 dd d b 0 nmos_3p3 W=50u L=0.28u
+Rb b 0 6.8k
+Cout b load 1u
+RL load 0 50
+.ac dec 100 100 1Meg
+.meas ac G1 find V(d)/V(sig) at=10k
+.meas ac Gbuf find V(load)/V(d) at=10k
+.meas ac Gtotal find V(load)/V(sig) at=10k
+.end
